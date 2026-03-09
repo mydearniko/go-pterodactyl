@@ -4,7 +4,7 @@ import (
 	"context"
 	"net/http"
 
-	"github.com/idanyas/go-pterodactyl/models"
+	"github.com/mydearniko/go-pterodactyl/models"
 )
 
 // GetSystemPermissions retrieves all available permissions that can be assigned to subusers.

@@ -7,7 +7,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/idanyas/go-pterodactyl/transport"
+	"github.com/mydearniko/go-pterodactyl/transport"
 )
 
 // ErrorSource provides an optional object pointing to the specific field that caused the error.

@@ -7,8 +7,8 @@ import (
 	"os"
 	"time"
 
-	"github.com/idanyas/go-pterodactyl"
-	"github.com/idanyas/go-pterodactyl/pagination"
+	"github.com/mydearniko/go-pterodactyl"
+	"github.com/mydearniko/go-pterodactyl/pagination"
 )
 
 func main() {

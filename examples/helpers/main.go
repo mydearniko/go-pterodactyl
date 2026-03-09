@@ -7,9 +7,9 @@ import (
 	"os"
 	"time"
 
-	"github.com/idanyas/go-pterodactyl"
-	"github.com/idanyas/go-pterodactyl/client"
-	"github.com/idanyas/go-pterodactyl/helpers"
+	"github.com/mydearniko/go-pterodactyl"
+	"github.com/mydearniko/go-pterodactyl/client"
+	"github.com/mydearniko/go-pterodactyl/helpers"
 )
 
 func main() {

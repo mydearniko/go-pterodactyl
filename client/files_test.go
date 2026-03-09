@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"testing"
 
-	"github.com/idanyas/go-pterodactyl/client"
+	"github.com/mydearniko/go-pterodactyl/client"
 )
 
 func TestFiles_ListFiles(t *testing.T) {

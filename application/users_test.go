@@ -8,9 +8,9 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/idanyas/go-pterodactyl"
-	"github.com/idanyas/go-pterodactyl/application"
-	"github.com/idanyas/go-pterodactyl/pagination"
+	"github.com/mydearniko/go-pterodactyl"
+	"github.com/mydearniko/go-pterodactyl/application"
+	"github.com/mydearniko/go-pterodactyl/pagination"
 )
 
 func TestUsers_ListUsers(t *testing.T) {

@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"net/http"
 
-	"github.com/idanyas/go-pterodactyl/models"
-	"github.com/idanyas/go-pterodactyl/pagination"
+	"github.com/mydearniko/go-pterodactyl/models"
+	"github.com/mydearniko/go-pterodactyl/pagination"
 )
 
 // CreateNodeRequest defines the request body for creating a new node.

@@ -9,7 +9,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/idanyas/go-pterodactyl/models"
+	"github.com/mydearniko/go-pterodactyl/models"
 )
 
 // Paginator provides an iterator-style interface for paginated API results.

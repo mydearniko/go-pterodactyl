@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"net/http"
 
-	"github.com/idanyas/go-pterodactyl/websocket"
+	"github.com/mydearniko/go-pterodactyl/websocket"
 )
 
 // ConnectWebSocket establishes a WebSocket connection to a server.

@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"testing"
 
-	"github.com/idanyas/go-pterodactyl/client"
+	"github.com/mydearniko/go-pterodactyl/client"
 )
 
 func TestAccount_GetAccount(t *testing.T) {

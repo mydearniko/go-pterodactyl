@@ -1,4 +1,4 @@
-module github.com/idanyas/go-pterodactyl
+module github.com/mydearniko/go-pterodactyl
 
 go 1.25.1
 

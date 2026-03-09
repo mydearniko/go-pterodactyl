@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"net/http"
 
-	"github.com/idanyas/go-pterodactyl/models"
+	"github.com/mydearniko/go-pterodactyl/models"
 )
 
 // GetStartupConfig retrieves the startup configuration and environment variables for a server.

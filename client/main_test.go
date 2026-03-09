@@ -5,7 +5,7 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/idanyas/go-pterodactyl"
+	"github.com/mydearniko/go-pterodactyl"
 )
 
 // setup sets up a test HTTP server.

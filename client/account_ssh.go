@@ -4,7 +4,7 @@ import (
 	"context"
 	"net/http"
 
-	"github.com/idanyas/go-pterodactyl/models"
+	"github.com/mydearniko/go-pterodactyl/models"
 )
 
 // ListSSHKeys retrieves a list of SSH public keys associated with the account.

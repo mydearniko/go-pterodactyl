@@ -11,10 +11,10 @@ import (
 	"net/url"
 	"strings"
 
-	"github.com/idanyas/go-pterodactyl/application"
-	"github.com/idanyas/go-pterodactyl/client"
-	"github.com/idanyas/go-pterodactyl/pagination"
-	"github.com/idanyas/go-pterodactyl/transport"
+	"github.com/mydearniko/go-pterodactyl/application"
+	"github.com/mydearniko/go-pterodactyl/client"
+	"github.com/mydearniko/go-pterodactyl/pagination"
+	"github.com/mydearniko/go-pterodactyl/transport"
 )
 
 const (

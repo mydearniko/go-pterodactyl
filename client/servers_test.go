@@ -7,8 +7,8 @@ import (
 	"net/http"
 	"testing"
 
-	"github.com/idanyas/go-pterodactyl"
-	"github.com/idanyas/go-pterodactyl/client"
+	"github.com/mydearniko/go-pterodactyl"
+	"github.com/mydearniko/go-pterodactyl/client"
 )
 
 func TestServers_ListServers(t *testing.T) {

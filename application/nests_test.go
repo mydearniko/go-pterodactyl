@@ -6,8 +6,8 @@ import (
 	"net/http"
 	"testing"
 
-	"github.com/idanyas/go-pterodactyl"
-	"github.com/idanyas/go-pterodactyl/application"
+	"github.com/mydearniko/go-pterodactyl"
+	"github.com/mydearniko/go-pterodactyl/application"
 )
 
 func TestNests_ListNests(t *testing.T) {

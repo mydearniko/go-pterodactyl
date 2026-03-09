@@ -5,10 +5,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/idanyas/go-pterodactyl/client"
-	"github.com/idanyas/go-pterodactyl/models"
-	"github.com/idanyas/go-pterodactyl/pagination"
-	"github.com/idanyas/go-pterodactyl/websocket"
+	"github.com/mydearniko/go-pterodactyl/client"
+	"github.com/mydearniko/go-pterodactyl/models"
+	"github.com/mydearniko/go-pterodactyl/pagination"
+	"github.com/mydearniko/go-pterodactyl/websocket"
 )
 
 // mockClientForHelpers is a mock implementation of client.ClientClient for testing helpers.

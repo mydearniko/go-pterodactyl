@@ -7,7 +7,7 @@ import (
 	"net/http"
 	"testing"
 
-	"github.com/idanyas/go-pterodactyl/client"
+	"github.com/mydearniko/go-pterodactyl/client"
 )
 
 func TestSubusers_ListSubusers(t *testing.T) {

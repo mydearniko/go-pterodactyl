@@ -4,8 +4,8 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/idanyas/go-pterodactyl/models"
-	"github.com/idanyas/go-pterodactyl/pagination"
+	"github.com/mydearniko/go-pterodactyl/models"
+	"github.com/mydearniko/go-pterodactyl/pagination"
 )
 
 // ListAccountActivity retrieves activity logs for the authenticated account.

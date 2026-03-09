@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"net/http"
 
-	"github.com/idanyas/go-pterodactyl/models"
+	"github.com/mydearniko/go-pterodactyl/models"
 )
 
 // CreateBackupRequest defines the request body for creating a new backup.

@@ -8,8 +8,8 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/idanyas/go-pterodactyl/client"
-	"github.com/idanyas/go-pterodactyl/models"
+	"github.com/mydearniko/go-pterodactyl/client"
+	"github.com/mydearniko/go-pterodactyl/models"
 )
 
 // StateWaiter provides methods to wait for server state changes.

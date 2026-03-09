@@ -8,8 +8,8 @@ import (
 	"os/signal"
 	"time"
 
-	"github.com/idanyas/go-pterodactyl"
-	"github.com/idanyas/go-pterodactyl/websocket"
+	"github.com/mydearniko/go-pterodactyl"
+	"github.com/mydearniko/go-pterodactyl/websocket"
 )
 
 func main() {

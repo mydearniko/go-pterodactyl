@@ -5,9 +5,9 @@ import (
 	"context"
 	"net/http"
 
-	"github.com/idanyas/go-pterodactyl/models"
-	"github.com/idanyas/go-pterodactyl/pagination"
-	"github.com/idanyas/go-pterodactyl/websocket"
+	"github.com/mydearniko/go-pterodactyl/models"
+	"github.com/mydearniko/go-pterodactyl/pagination"
+	"github.com/mydearniko/go-pterodactyl/websocket"
 )
 
 // PaginatorClient defines the interface required by the Paginator.

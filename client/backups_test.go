@@ -7,7 +7,7 @@ import (
 	"net/http"
 	"testing"
 
-	"github.com/idanyas/go-pterodactyl/client"
+	"github.com/mydearniko/go-pterodactyl/client"
 )
 
 func TestBackups_ListBackups(t *testing.T) {

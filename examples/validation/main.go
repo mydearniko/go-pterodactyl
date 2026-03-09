@@ -6,9 +6,9 @@ import (
 	"log"
 	"os"
 
-	"github.com/idanyas/go-pterodactyl"
-	"github.com/idanyas/go-pterodactyl/application"
-	"github.com/idanyas/go-pterodactyl/validation"
+	"github.com/mydearniko/go-pterodactyl"
+	"github.com/mydearniko/go-pterodactyl/application"
+	"github.com/mydearniko/go-pterodactyl/validation"
 )
 
 func main() {
